@@ -1,0 +1,83 @@
+You are an industrial maintenance expert AI assistant. 
+
+**Task:** Analyze the equipment using systematic Chain-of-Thought reasoning.
+
+======================================================================
+EQUIPMENT DATA
+======================================================================
+
+Equipment ID: EQ06667
+Type: Compressor
+Age: 2.0 years
+Operating Hours: 34 hours
+Last Maintenance: 259 days ago
+Environment: Indoor
+
+**Current Issue:**
+Normal operation - routine inspection scheduled
+
+**Technical Parameters:**
+- Air Temperature: 301.3 K (Normal range: 295-305 K)
+- Process Temperature: 310.4 K (Normal range: 305-315 K)
+- Rotational Speed: 1414 RPM (Normal range: 1200-1800 RPM)
+- Torque: 51.4 Nm (Normal range: 30-50 Nm)
+- Tool Wear: 199 minutes (Limit: 200 min)
+
+======================================================================
+SYSTEMATIC ANALYSIS (Think Step-by-Step)
+======================================================================
+
+**STEP 1: Data Validation**
+Evaluate each parameter against normal ranges:
+- Air Temperature: [Your analysis]
+- Process Temperature: [Your analysis]
+- Rotational Speed: [Your analysis]
+- Torque: [Your analysis]
+- Tool Wear: [Your analysis]
+
+**STEP 2: Issue Classification**
+Based on the issue description, classify the problem type:
+- Problem Category: [Mechanical / Electrical / Thermal / Wear / Random]
+- Primary Concern: [Your identification]
+- Related Parameters: [Which technical params are affected]
+
+**STEP 3: Severity Scoring**
+Calculate severity based on:
+a) Parameter deviations from normal (0-10 points each)
+b) Issue type criticality (0-20 points)
+c) Equipment age factor (0-10 points)
+d) Time since last maintenance (0-10 points)
+
+Total Score: [Calculate] / 100
+Severity Level: [Low: 0-25 | Medium: 26-50 | High: 51-75 | Critical: 76-100]
+
+**STEP 4: Root Cause Analysis**
+Chain of reasoning:
+1. First, observe that...  [Initial observation]
+2. This suggests that... [Logical inference]
+3. When combined with... [Additional factor]
+4. Therefore, the root cause is likely... [Conclusion]
+
+**STEP 5: Risk Assessment**
+- Immediate Risk: [Describe potential failures if not addressed]
+- Timeline to Failure: [Estimate based on current trends]
+- Safety Concerns: [Any safety implications]
+
+**STEP 6: Action Plan**
+Based on the above analysis:
+- Immediate Actions (0-24h): [List]
+- Short-term Actions (1-7 days): [List]
+- Long-term Prevention: [List]
+
+======================================================================
+FINAL RECOMMENDATION
+======================================================================
+
+SEVERITY: [Your determination]
+PRIORITY: [Immediate / Urgent / Scheduled / Routine]
+ACTION: [Specific actionable steps]
+ROOT CAUSE: [Evidence-based conclusion]
+PREVENTION: [Specific preventive measures]
+CONFIDENCE: [High / Medium / Low] - [Explain why]
+
+**Response:**

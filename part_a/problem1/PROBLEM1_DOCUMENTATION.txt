@@ -1,0 +1,111 @@
+
+======================================================================
+MAIA ASSESSMENT - PART A - PROBLEM 1
+PROMPTING STRATEGIES FOR PREDICTIVE MAINTENANCE
+======================================================================
+
+Auteur: Myriam
+Date: 2025-12-05
+
+======================================================================
+1. OBJECTIF
+======================================================================
+
+Concevoir et comparer 3 stratégies de prompting distinctes pour résoudre
+un problème de maintenance prédictive industrielle.
+
+======================================================================
+2. DATASET
+======================================================================
+
+- Source: AI4I 2020 Predictive Maintenance (Kaggle)
+- Transformation: Format equipment_maintenance avec enrichissement
+- Cas de test: 5 équipements avec sévérités variées
+- Exemples few-shot: 4 cas annotés (1 par sévérité)
+
+======================================================================
+3.  STRATÉGIES CONÇUES
+======================================================================
+
+**Strategy 1: Zero-Shot**
+- Approche: Prompt direct sans exemples
+- Tokens: ~400-500
+- Forces: Simplicité, flexibilité
+- Faiblesses: Cohérence variable
+
+**Strategy 2: Few-Shot Learning**
+- Approche: 4 exemples annotés (Low/Medium/High/Critical)
+- Tokens: ~1200-1500
+- Forces: Cohérence améliorée, format guidé
+- Faiblesses: Coût en tokens élevé
+
+**Strategy 3: Chain-of-Thought**
+- Approche: Raisonnement structuré en 6 étapes
+- Tokens: ~800-1000
+- Forces: Explicabilité, performance sur cas complexes
+- Faiblesses: Verbosité, coût
+
+======================================================================
+4.  FICHIERS GÉNÉRÉS
+======================================================================
+
+part_a/problem1/
+├── prompts/
+│   ├── strategy1_zero_shot.txt
+│   ├── strategy2_few_shot.txt
+│   └── strategy3_chain_of_thought.txt
+│
+├── outputs/
+│   ├── case_1_EQ. ../
+│   │   ├── equipment_data.json
+│   │   ├── prompt_zero_shot.txt
+│   │   ├── prompt_few_shot. txt
+│   │   └── prompt_chain_of_thought. txt
+│   ├── case_2_EQ.../
+│   └── ...  (5 cases)
+│
+├── strategies_comparison.json
+└── problem1_prompting_strategies.ipynb
+
+======================================================================
+5. PROCHAINES ÉTAPES
+======================================================================
+
+Pour évaluer ces stratégies (Problem 1 - Suite):
+
+1.  Tester les prompts avec un LLM (GPT-4, Claude, etc.)
+2.  Comparer les réponses en termes de:
+   - Précision de la classification de sévérité
+   - Qualité de l'analyse des causes racines
+   - Pertinence des recommandations
+   - Cohérence du format de sortie
+3. Calculer des métriques:
+   - Accuracy sur la sévérité
+   - Temps de génération
+   - Coût en tokens
+4. Documenter les résultats dans un rapport
+
+======================================================================
+6.  RECOMMANDATIONS
+======================================================================
+
+**Quand utiliser chaque stratégie:**
+
+Zero-Shot:
+- Prototypage rapide
+- Cas simples avec peu de contexte
+- Budget tokens limité
+
+Few-Shot:
+- Production avec format standardisé
+- Disponibilité d'exemples de qualité
+- Besoin de cohérence élevée
+
+Chain-of-Thought:
+- Décisions critiques de sécurité
+- Besoin d'explicabilité réglementaire
+- Cas complexes multi-facteurs
+
+======================================================================
+
+PROBLÈME 1 TERMINÉ

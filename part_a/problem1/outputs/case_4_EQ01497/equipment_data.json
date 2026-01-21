@@ -1,0 +1,18 @@
+{
+  "equipment_id": "EQ01497",
+  "product_id": "L48676",
+  "equipment_type": "Compressor",
+  "age_years": 3.3,
+  "last_maintenance_days": 40,
+  "issue_description": "Power system failure - electrical issue detected",
+  "severity": "Critical",
+  "environment": "Indoor",
+  "operating_hours": 30,
+  "air_temp_K": 298.0,
+  "process_temp_K": 308.7,
+  "rotational_speed_rpm": 1268,
+  "torque_Nm": 69.4,
+  "tool_wear_min": 189,
+  "failure_target": 1,
+  "failure_type": "Power Failure"
+}

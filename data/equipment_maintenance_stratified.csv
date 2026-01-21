@@ -1,0 +1,81 @@
+equipment_id,product_id,equipment_type,age_years,last_maintenance_days,issue_description,severity,environment,operating_hours,air_temp_K,process_temp_K,rotational_speed_rpm,torque_Nm,tool_wear_min,failure_target,failure_type
+EQ06249,L53428,Compressor,3.7,81,Power system failure - electrical issue detected,Critical,Outdoor,34,300.8,310.1,1405,61.2,189,1,Power Failure
+EQ01497,L48676,Compressor,3.3,40,Power system failure - electrical issue detected,Critical,Indoor,30,298.0,308.7,1268,69.4,189,1,Power Failure
+EQ06679,M21538,Pump,3.0,270,Power system failure - electrical issue detected,Critical,Indoor,32,301.5,310.7,1336,65.6,0,1,Power Failure
+EQ06800,M21659,Pump,2.9,25,Power system failure - electrical issue detected,Critical,Indoor,63,301.1,310.7,2636,12.2,100,1,Power Failure
+EQ00051,L47230,Compressor,4.9,117,Power system failure - electrical issue detected,Critical,Indoor,69,298.9,309.1,2861,4.6,143,1,Power Failure
+EQ02016,L49195,Compressor,2.4,185,Power system failure - electrical issue detected,Critical,Indoor,31,298.5,308.2,1301,66.3,42,1,Power Failure
+EQ03868,M18727,Pump,3.5,24,Power system failure - electrical issue detected,Critical,Outdoor,65,302.7,311.6,2709,9.7,2,1,Power Failure
+EQ03944,L51123,Compressor,2.3,226,Power system failure - electrical issue detected,Critical,Indoor,32,302.3,311.4,1333,66.7,205,1,Power Failure
+EQ00848,L48027,Compressor,5.0,211,Power system failure - electrical issue detected,Critical,Indoor,68,296.4,307.4,2833,5.6,213,1,Power Failure
+EQ04072,L51251,Compressor,3.5,84,Power system failure - electrical issue detected,Critical,Outdoor,32,301.9,310.6,1331,68.6,85,1,Power Failure
+EQ07998,M22857,Pump,2.5,40,Power system failure - electrical issue detected,Critical,Indoor,65,301.0,312.2,2710,9.7,143,1,Power Failure
+EQ04937,L52116,Compressor,4.6,47,Power system failure - electrical issue detected,Critical,Indoor,31,303.5,312.4,1284,70.6,94,1,Power Failure
+EQ07570,L54749,Compressor,0.7,159,Power system failure - electrical issue detected,Critical,Indoor,30,300.2,311.0,1255,71.8,149,1,Power Failure
+EQ04293,M19152,Pump,3.0,243,Power system failure - electrical issue detected,Critical,Indoor,57,301.8,310.1,2372,13.9,205,1,Power Failure
+EQ00904,L48083,Compressor,3.1,270,Power system failure - electrical issue detected,Critical,Indoor,54,295.7,306.2,2270,14.6,149,1,Power Failure
+EQ00208,M15067,Pump,3.5,124,Power system failure - electrical issue detected,Critical,Outdoor,34,298.4,308.7,1421,60.7,119,1,Power Failure
+EQ01285,L48464,Compressor,2.0,259,Power system failure - electrical issue detected,Critical,Indoor,52,298.4,309.5,2153,15.3,98,1,Power Failure
+EQ02234,L49413,Compressor,4.3,186,Power system failure - electrical issue detected,Critical,Indoor,61,299.5,308.7,2549,13.0,179,1,Power Failure
+EQ03855,L51034,Compressor,3.5,26,Power system failure - electrical issue detected,Critical,Indoor,32,302.4,311.0,1338,67.6,194,1,Power Failure
+EQ06025,L53204,Compressor,0.9,286,Power system failure - electrical issue detected,Critical,Outdoor,33,300.7,310.9,1356,65.3,66,1,Power Failure
+EQ08196,L55375,Compressor,1.9,250,Excessive mechanical load - stress beyond limits,High,Indoor,33,299.4,310.8,1376,53.9,215,1,Overstrain Failure
+EQ09415,L56594,Compressor,2.6,266,Excessive mechanical load - stress beyond limits,High,Indoor,32,298.1,308.6,1354,53.9,207,1,Overstrain Failure
+EQ04571,L51750,Compressor,2.8,96,Overheating detected - cooling system malfunction,High,Outdoor,31,302.8,310.9,1312,52.2,40,1,Heat Dissipation Failure
+EQ04186,L51365,Compressor,3.3,139,Overheating detected - cooling system malfunction,High,Indoor,32,302.2,310.6,1348,48.4,161,1,Heat Dissipation Failure
+EQ04496,L51675,Compressor,3.2,295,Overheating detected - cooling system malfunction,High,Indoor,33,302.6,310.4,1359,57.2,67,1,Heat Dissipation Failure
+EQ01420,L48599,Compressor,4.7,10,Excessive mechanical load - stress beyond limits,High,Indoor,32,298.7,309.8,1354,53.3,212,1,Overstrain Failure
+EQ01086,L48265,Compressor,2.6,237,Excessive mechanical load - stress beyond limits,High,Indoor,33,297.0,307.8,1385,56.4,202,1,Overstrain Failure
+EQ01584,L48763,Compressor,2.7,32,Excessive mechanical load - stress beyond limits,High,Indoor,31,298.2,308.4,1310,61.0,189,1,Overstrain Failure
+EQ04771,L51950,Compressor,0.5,16,Overheating detected - cooling system malfunction,High,Indoor,32,303.5,311.9,1344,49.3,93,1,Heat Dissipation Failure
+EQ04662,L51841,Compressor,3.2,99,Overheating detected - cooling system malfunction,High,Outdoor,32,303.3,311.3,1350,48.1,32,1,Heat Dissipation Failure
+EQ04559,L51738,Compressor,4.7,99,Overheating detected - cooling system malfunction,High,Indoor,33,302.7,310.7,1369,47.5,11,1,Heat Dissipation Failure
+EQ04442,L51621,Compressor,4.2,59,Overheating detected - cooling system malfunction,High,Outdoor,32,302.5,310.2,1329,50.6,148,1,Heat Dissipation Failure
+EQ01834,L49013,Compressor,3.9,292,Excessive mechanical load - stress beyond limits,High,Indoor,32,297.8,307.3,1327,61.0,186,1,Overstrain Failure
+EQ06925,L54104,Compressor,3.3,110,Excessive mechanical load - stress beyond limits,High,Indoor,35,301.2,311.6,1461,52.9,208,1,Overstrain Failure
+EQ04384,L51563,Compressor,3.0,130,Overheating detected - cooling system malfunction,High,Indoor,31,301.7,309.5,1298,65.5,229,1,Heat Dissipation Failure
+EQ04633,M19492,Pump,4.1,286,Overheating detected - cooling system malfunction,High,Indoor,32,302.9,311.2,1330,53.7,200,1,Heat Dissipation Failure
+EQ04528,M19387,Pump,4.6,205,Overheating detected - cooling system malfunction,High,Indoor,33,302.4,310.5,1372,45.7,144,1,Heat Dissipation Failure
+EQ04212,L51391,Compressor,3.1,152,Overheating detected - cooling system malfunction,High,Indoor,32,302.1,310.7,1314,52.8,8,1,Heat Dissipation Failure
+EQ04154,M19013,Pump,2.1,28,Overheating detected - cooling system malfunction,High,Outdoor,29,302.0,310.4,1212,55.6,79,1,Heat Dissipation Failure
+EQ04033,L51212,Compressor,0.9,240,Excessive mechanical load - stress beyond limits,High,Indoor,33,302.0,310.8,1383,50.3,231,1,Overstrain Failure
+EQ06131,L53310,Compressor,2.2,62,Normal operation - routine inspection scheduled,Low,Indoor,35,301.0,310.9,1473,44.2,116,0,No Failure
+EQ09064,L56243,Compressor,2.3,101,Normal operation - routine inspection scheduled,Low,Indoor,34,297.2,308.3,1419,39.7,115,0,No Failure
+EQ02752,L49931,Compressor,3.5,30,Normal operation - routine inspection scheduled,Low,Indoor,34,299.7,309.1,1417,50.1,187,0,No Failure
+EQ05745,H35158,Motor,1.2,236,Normal operation - routine inspection scheduled,Low,Indoor,36,302.2,311.5,1482,42.6,16,0,No Failure
+EQ03780,L50959,Compressor,4.5,74,Normal operation - routine inspection scheduled,Low,Outdoor,40,302.3,311.0,1657,31.1,3,0,No Failure
+EQ06087,L53266,Compressor,3.9,51,Normal operation - routine inspection scheduled,Low,Indoor,36,300.9,310.8,1482,37.0,5,0,No Failure
+EQ06995,L54174,Compressor,4.7,234,Normal operation - routine inspection scheduled,Low,Indoor,33,300.6,310.8,1375,53.2,179,0,No Failure
+EQ03937,L51116,Compressor,2.4,158,Normal operation - routine inspection scheduled,Low,Indoor,48,302.5,311.5,1985,18.8,190,0,No Failure
+EQ06667,L53846,Compressor,2.0,259,Normal operation - routine inspection scheduled,Low,Indoor,34,301.3,310.4,1414,51.4,199,0,No Failure
+EQ04296,L51475,Compressor,1.8,74,Normal operation - routine inspection scheduled,Low,Indoor,35,301.8,310.2,1457,40.4,213,0,No Failure
+EQ06395,M21254,Pump,5.0,211,Normal operation - routine inspection scheduled,Low,Indoor,34,300.2,309.7,1408,44.0,144,0,No Failure
+EQ09849,H39262,Motor,3.2,43,Normal operation - routine inspection scheduled,Low,Indoor,38,298.5,309.2,1568,40.6,39,0,No Failure
+EQ05888,H35301,Motor,4.6,48,Normal operation - routine inspection scheduled,Low,Indoor,35,301.4,311.1,1445,41.4,144,0,No Failure
+EQ09785,M24644,Pump,2.9,124,Normal operation - routine inspection scheduled,Low,Indoor,34,298.7,309.8,1435,48.8,71,0,No Failure
+EQ05941,M20800,Pump,2.4,53,Normal operation - routine inspection scheduled,Low,Indoor,34,300.6,310.6,1427,52.8,75,0,No Failure
+EQ02128,H31541,Motor,1.2,288,Normal operation - routine inspection scheduled,Low,Outdoor,34,299.3,309.0,1425,40.6,123,0,No Failure
+EQ07530,L54709,Compressor,1.7,193,Normal operation - routine inspection scheduled,Low,Outdoor,35,300.1,311.4,1467,35.7,45,0,No Failure
+EQ03636,M18495,Pump,2.7,181,Normal operation - routine inspection scheduled,Low,Indoor,39,302.1,311.2,1616,35.1,57,0,No Failure
+EQ05360,M20219,Pump,2.7,171,Normal operation - routine inspection scheduled,Low,Outdoor,34,303.3,312.6,1397,47.1,137,0,No Failure
+EQ00040,L47219,Compressor,2.5,229,Normal operation - routine inspection scheduled,Low,Outdoor,32,298.8,309.1,1350,52.5,111,0,No Failure
+EQ04208,M19067,Pump,2.9,207,Tool degradation exceeds acceptable threshold,Medium,Indoor,41,302.3,310.9,1710,30.4,218,1,Tool Wear Failure
+EQ09016,L56195,Compressor,0.8,59,Normal operation - routine inspection scheduled,Medium,Indoor,34,297.2,308.1,1431,49.7,210,1,No Failure
+EQ08847,M23706,Pump,4.7,92,Tool degradation exceeds acceptable threshold,Medium,Indoor,32,297.4,308.8,1325,62.4,204,1,Tool Wear Failure
+EQ02942,M17801,Pump,3.2,168,Tool degradation exceeds acceptable threshold,Medium,Indoor,48,300.7,309.6,1996,19.8,203,1,Tool Wear Failure
+EQ08358,L55537,Compressor,2.9,39,Tool degradation exceeds acceptable threshold,Medium,Indoor,33,298.5,309.5,1385,46.3,203,1,Tool Wear Failure
+EQ01764,L48943,Compressor,2.7,291,Tool degradation exceeds acceptable threshold,Medium,Outdoor,36,298.2,307.6,1511,31.0,209,1,Tool Wear Failure
+EQ04035,L51214,Compressor,1.2,143,Tool degradation exceeds acceptable threshold,Medium,Indoor,39,302.0,310.8,1615,29.0,235,1,Tool Wear Failure
+EQ09577,L56756,Compressor,3.7,286,Tool degradation exceeds acceptable threshold,Medium,Indoor,46,299.6,310.7,1922,23.3,205,1,Tool Wear Failure
+EQ01510,L48689,Compressor,3.9,154,Tool degradation exceeds acceptable threshold,Medium,Indoor,34,298.0,308.5,1429,37.7,220,1,Tool Wear Failure
+EQ06257,L53436,Compressor,3.3,248,Tool degradation exceeds acceptable threshold,Medium,Outdoor,36,301.0,310.6,1493,37.8,206,1,Tool Wear Failure
+EQ03530,L50709,Compressor,2.5,58,Tool degradation exceeds acceptable threshold,Medium,Outdoor,38,301.9,310.9,1567,39.0,214,1,Tool Wear Failure
+EQ02245,M17104,Pump,4.4,166,Tool degradation exceeds acceptable threshold,Medium,Indoor,37,299.3,308.4,1542,37.5,203,1,Tool Wear Failure
+EQ05310,M20169,Pump,4.5,37,Tool degradation exceeds acceptable threshold,Medium,Indoor,34,303.9,313.2,1422,48.0,215,1,Tool Wear Failure
+EQ01997,M16856,Pump,4.8,184,Tool degradation exceeds acceptable threshold,Medium,Indoor,34,298.4,308.0,1416,38.2,198,1,Tool Wear Failure
+EQ06420,H35833,Motor,2.8,58,Tool degradation exceeds acceptable threshold,Medium,Indoor,33,300.3,309.9,1394,46.7,210,1,Tool Wear Failure
+EQ01683,H31096,Motor,3.4,229,Tool degradation exceeds acceptable threshold,Medium,Indoor,38,297.9,307.4,1604,36.1,225,1,Tool Wear Failure
+EQ07088,L54267,Compressor,3.3,61,Tool degradation exceeds acceptable threshold,Medium,Outdoor,40,300.6,310.3,1648,30.5,217,1,Tool Wear Failure
+EQ04817,L51996,Compressor,4.6,43,Tool degradation exceeds acceptable threshold,Medium,Indoor,37,303.4,312.0,1521,35.9,215,1,Tool Wear Failure
+EQ08507,L55686,Compressor,0.5,268,Normal operation - routine inspection scheduled,Medium,Outdoor,41,298.4,309.6,1710,27.3,163,1,No Failure
+EQ06341,H35754,Motor,1.6,229,Tool degradation exceeds acceptable threshold,Medium,Outdoor,34,300.5,309.9,1397,45.9,210,1,Tool Wear Failure

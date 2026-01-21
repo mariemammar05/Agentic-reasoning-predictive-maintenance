@@ -1,0 +1,18 @@
+{
+  "equipment_id": "EQ04212",
+  "product_id": "L51391",
+  "equipment_type": "Compressor",
+  "age_years": 3.1,
+  "last_maintenance_days": 152,
+  "issue_description": "Overheating detected - cooling system malfunction",
+  "severity": "High",
+  "environment": "Indoor",
+  "operating_hours": 32,
+  "air_temp_K": 302.1,
+  "process_temp_K": 310.7,
+  "rotational_speed_rpm": 1314,
+  "torque_Nm": 52.8,
+  "tool_wear_min": 8,
+  "failure_target": 1,
+  "failure_type": "Heat Dissipation Failure"
+}

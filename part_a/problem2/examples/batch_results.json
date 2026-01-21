@@ -1,0 +1,920 @@
+[
+  {
+    "equipment_id": "EQ06249",
+    "timestamp": "2025-12-07T13:05:51.540110",
+    "agent_results": {
+      "data_analyst": {
+        "agent_name": "Data Analyst Agent",
+        "timestamp": "2025-12-07T13:05:51.540110",
+        "analysis": {
+          "anomalies_detected": 1,
+          "anomaly_details": [
+            "torque_Nm: 61.2 (above threshold by 22.4%)"
+          ],
+          "severity_score": 22.4,
+          "parameters_checked": 5
+        },
+        "confidence": 0.6,
+        "recommendations": [
+          "Continue monitoring"
+        ]
+      },
+      "domain_expert": {
+        "agent_name": "Domain Expert Agent",
+        "timestamp": "2025-12-07T13:05:51.546960",
+        "analysis": {
+          "equipment_type": "Compressor",
+          "risk_factors": [],
+          "risk_score": 0,
+          "expected_maintenance_interval": 90,
+          "common_failure_match": false
+        },
+        "confidence": 0.6,
+        "recommendations": [
+          "Standard maintenance protocol sufficient"
+        ]
+      },
+      "planner": {
+        "agent_name": "Planner Agent",
+        "timestamp": "2025-12-07T13:05:51.546960",
+        "analysis": {
+          "priority": "LOW",
+          "timeline": "30 days",
+          "combined_severity_score": 11.2,
+          "action_plan": {
+            "immediate_actions": [],
+            "short_term_actions": [],
+            "long_term_actions": [
+              "Include in next scheduled maintenance",
+              "Continue routine monitoring"
+            ],
+            "resources_needed": [
+              "Routine crew"
+            ],
+            "estimated_downtime_hours": 1
+          }
+        },
+        "confidence": 0.85,
+        "recommendations": [
+          "Priority: LOW",
+          "Execute within: 30 days",
+          "Estimated downtime: 1 hours"
+        ]
+      },
+      "validator": {
+        "agent_name": "Validator Agent",
+        "timestamp": "2025-12-07T13:05:51.546960",
+        "analysis": {
+          "validation_checks": {
+            "confidence_consistency": true,
+            "recommendation_alignment": true,
+            "severity_coherence": true,
+            "data_completeness": true
+          },
+          "checks_passed": 4,
+          "checks_total": 4,
+          "issues_found": [],
+          "average_confidence": 0.683,
+          "validation_passed": true
+        },
+        "confidence": 0.9,
+        "recommendations": [
+          "Analysis validated - proceed with recommendations"
+        ]
+      }
+    },
+    "final_decision": {
+      "severity": "LOW",
+      "timeline": "30 days",
+      "action_plan": {
+        "immediate_actions": [],
+        "short_term_actions": [],
+        "long_term_actions": [
+          "Include in next scheduled maintenance",
+          "Continue routine monitoring"
+        ],
+        "resources_needed": [
+          "Routine crew"
+        ],
+        "estimated_downtime_hours": 1
+      },
+      "validated": true,
+      "overall_confidence": 0.683,
+      "consolidated_recommendations": [
+        "Continue monitoring",
+        "Standard maintenance protocol sufficient",
+        "Priority: LOW",
+        "Execute within: 30 days",
+        "Estimated downtime: 1 hours",
+        "Analysis validated - proceed with recommendations"
+      ]
+    }
+  },
+  {
+    "equipment_id": "EQ02234",
+    "timestamp": "2025-12-07T13:05:51.546960",
+    "agent_results": {
+      "data_analyst": {
+        "agent_name": "Data Analyst Agent",
+        "timestamp": "2025-12-07T13:05:51.546960",
+        "analysis": {
+          "anomalies_detected": 3,
+          "anomaly_details": [
+            "rotational_speed_rpm: 2549.0 (above threshold by 41.6%)",
+            "torque_Nm: 13.0 (below threshold by 56.7%)",
+            "Maintenance overdue: 186 days"
+          ],
+          "severity_score": 113.28,
+          "parameters_checked": 5
+        },
+        "confidence": 0.8,
+        "recommendations": [
+          "Immediate inspection required"
+        ]
+      },
+      "domain_expert": {
+        "agent_name": "Domain Expert Agent",
+        "timestamp": "2025-12-07T13:05:51.546960",
+        "analysis": {
+          "equipment_type": "Compressor",
+          "risk_factors": [
+            "Maintenance overdue by 96 days",
+            "Critical parameter affected: rotational_speed_rpm"
+          ],
+          "risk_score": 24.6,
+          "expected_maintenance_interval": 90,
+          "common_failure_match": false
+        },
+        "confidence": 0.6,
+        "recommendations": [
+          "Standard maintenance protocol sufficient"
+        ]
+      },
+      "planner": {
+        "agent_name": "Planner Agent",
+        "timestamp": "2025-12-07T13:05:51.546960",
+        "analysis": {
+          "priority": "CRITICAL",
+          "timeline": "0-4 hours",
+          "combined_severity_score": 68.94,
+          "action_plan": {
+            "immediate_actions": [
+              "Stop equipment operation",
+              "Isolate affected system",
+              "Contact emergency maintenance team",
+              "Prepare diagnostic equipment"
+            ],
+            "short_term_actions": [],
+            "long_term_actions": [],
+            "resources_needed": [
+              "Emergency crew",
+              "Spare parts",
+              "Diagnostic tools"
+            ],
+            "estimated_downtime_hours": 8
+          }
+        },
+        "confidence": 0.85,
+        "recommendations": [
+          "Priority: CRITICAL",
+          "Execute within: 0-4 hours",
+          "Estimated downtime: 8 hours"
+        ]
+      },
+      "validator": {
+        "agent_name": "Validator Agent",
+        "timestamp": "2025-12-07T13:05:51.546960",
+        "analysis": {
+          "validation_checks": {
+            "confidence_consistency": true,
+            "recommendation_alignment": true,
+            "severity_coherence": false,
+            "data_completeness": true
+          },
+          "checks_passed": 3,
+          "checks_total": 4,
+          "issues_found": [],
+          "average_confidence": 0.75,
+          "validation_passed": true
+        },
+        "confidence": 0.9,
+        "recommendations": [
+          "Analysis validated - proceed with recommendations"
+        ]
+      }
+    },
+    "final_decision": {
+      "severity": "CRITICAL",
+      "timeline": "0-4 hours",
+      "action_plan": {
+        "immediate_actions": [
+          "Stop equipment operation",
+          "Isolate affected system",
+          "Contact emergency maintenance team",
+          "Prepare diagnostic equipment"
+        ],
+        "short_term_actions": [],
+        "long_term_actions": [],
+        "resources_needed": [
+          "Emergency crew",
+          "Spare parts",
+          "Diagnostic tools"
+        ],
+        "estimated_downtime_hours": 8
+      },
+      "validated": true,
+      "overall_confidence": 0.75,
+      "consolidated_recommendations": [
+        "Immediate inspection required",
+        "Priority: CRITICAL",
+        "Standard maintenance protocol sufficient",
+        "Execute within: 0-4 hours",
+        "Estimated downtime: 8 hours",
+        "Analysis validated - proceed with recommendations"
+      ]
+    }
+  },
+  {
+    "equipment_id": "EQ08196",
+    "timestamp": "2025-12-07T13:05:51.546960",
+    "agent_results": {
+      "data_analyst": {
+        "agent_name": "Data Analyst Agent",
+        "timestamp": "2025-12-07T13:05:51.546960",
+        "analysis": {
+          "anomalies_detected": 3,
+          "anomaly_details": [
+            "torque_Nm: 53.9 (above threshold by 7.8%)",
+            "tool_wear_min: 215.0 (above threshold by 7.5%)",
+            "Maintenance overdue: 250 days"
+          ],
+          "severity_score": 30.3,
+          "parameters_checked": 5
+        },
+        "confidence": 0.8,
+        "recommendations": [
+          "Schedule maintenance within 7 days"
+        ]
+      },
+      "domain_expert": {
+        "agent_name": "Domain Expert Agent",
+        "timestamp": "2025-12-07T13:05:51.546960",
+        "analysis": {
+          "equipment_type": "Compressor",
+          "risk_factors": [
+            "Maintenance overdue by 160 days"
+          ],
+          "risk_score": 16.0,
+          "expected_maintenance_interval": 90,
+          "common_failure_match": false
+        },
+        "confidence": 0.6,
+        "recommendations": [
+          "Standard maintenance protocol sufficient"
+        ]
+      },
+      "planner": {
+        "agent_name": "Planner Agent",
+        "timestamp": "2025-12-07T13:05:51.546960",
+        "analysis": {
+          "priority": "MEDIUM",
+          "timeline": "3-7 days",
+          "combined_severity_score": 23.15,
+          "action_plan": {
+            "immediate_actions": [],
+            "short_term_actions": [
+              "Schedule maintenance window",
+              "Perform detailed inspection",
+              "Update maintenance logs"
+            ],
+            "long_term_actions": [
+              "Review maintenance schedule",
+              "Consider preventive upgrades"
+            ],
+            "resources_needed": [
+              "Standard maintenance crew"
+            ],
+            "estimated_downtime_hours": 2
+          }
+        },
+        "confidence": 0.85,
+        "recommendations": [
+          "Priority: MEDIUM",
+          "Execute within: 3-7 days",
+          "Estimated downtime: 2 hours"
+        ]
+      },
+      "validator": {
+        "agent_name": "Validator Agent",
+        "timestamp": "2025-12-07T13:05:51.546960",
+        "analysis": {
+          "validation_checks": {
+            "confidence_consistency": true,
+            "recommendation_alignment": true,
+            "severity_coherence": true,
+            "data_completeness": true
+          },
+          "checks_passed": 4,
+          "checks_total": 4,
+          "issues_found": [],
+          "average_confidence": 0.75,
+          "validation_passed": true
+        },
+        "confidence": 0.9,
+        "recommendations": [
+          "Analysis validated - proceed with recommendations"
+        ]
+      }
+    },
+    "final_decision": {
+      "severity": "MEDIUM",
+      "timeline": "3-7 days",
+      "action_plan": {
+        "immediate_actions": [],
+        "short_term_actions": [
+          "Schedule maintenance window",
+          "Perform detailed inspection",
+          "Update maintenance logs"
+        ],
+        "long_term_actions": [
+          "Review maintenance schedule",
+          "Consider preventive upgrades"
+        ],
+        "resources_needed": [
+          "Standard maintenance crew"
+        ],
+        "estimated_downtime_hours": 2
+      },
+      "validated": true,
+      "overall_confidence": 0.75,
+      "consolidated_recommendations": [
+        "Schedule maintenance within 7 days",
+        "Standard maintenance protocol sufficient",
+        "Priority: MEDIUM",
+        "Execute within: 3-7 days",
+        "Estimated downtime: 2 hours",
+        "Analysis validated - proceed with recommendations"
+      ]
+    }
+  },
+  {
+    "equipment_id": "EQ04212",
+    "timestamp": "2025-12-07T13:05:51.546960",
+    "agent_results": {
+      "data_analyst": {
+        "agent_name": "Data Analyst Agent",
+        "timestamp": "2025-12-07T13:05:51.546960",
+        "analysis": {
+          "anomalies_detected": 1,
+          "anomaly_details": [
+            "torque_Nm: 52.8 (above threshold by 5.6%)"
+          ],
+          "severity_score": 5.6,
+          "parameters_checked": 5
+        },
+        "confidence": 0.6,
+        "recommendations": [
+          "Continue monitoring"
+        ]
+      },
+      "domain_expert": {
+        "agent_name": "Domain Expert Agent",
+        "timestamp": "2025-12-07T13:05:51.546960",
+        "analysis": {
+          "equipment_type": "Compressor",
+          "risk_factors": [
+            "Maintenance overdue by 62 days"
+          ],
+          "risk_score": 6.2,
+          "expected_maintenance_interval": 90,
+          "common_failure_match": false
+        },
+        "confidence": 0.6,
+        "recommendations": [
+          "Standard maintenance protocol sufficient"
+        ]
+      },
+      "planner": {
+        "agent_name": "Planner Agent",
+        "timestamp": "2025-12-07T13:05:51.546960",
+        "analysis": {
+          "priority": "LOW",
+          "timeline": "30 days",
+          "combined_severity_score": 5.9,
+          "action_plan": {
+            "immediate_actions": [],
+            "short_term_actions": [],
+            "long_term_actions": [
+              "Include in next scheduled maintenance",
+              "Continue routine monitoring"
+            ],
+            "resources_needed": [
+              "Routine crew"
+            ],
+            "estimated_downtime_hours": 1
+          }
+        },
+        "confidence": 0.85,
+        "recommendations": [
+          "Priority: LOW",
+          "Execute within: 30 days",
+          "Estimated downtime: 1 hours"
+        ]
+      },
+      "validator": {
+        "agent_name": "Validator Agent",
+        "timestamp": "2025-12-07T13:05:51.546960",
+        "analysis": {
+          "validation_checks": {
+            "confidence_consistency": true,
+            "recommendation_alignment": true,
+            "severity_coherence": true,
+            "data_completeness": true
+          },
+          "checks_passed": 4,
+          "checks_total": 4,
+          "issues_found": [],
+          "average_confidence": 0.683,
+          "validation_passed": true
+        },
+        "confidence": 0.9,
+        "recommendations": [
+          "Analysis validated - proceed with recommendations"
+        ]
+      }
+    },
+    "final_decision": {
+      "severity": "LOW",
+      "timeline": "30 days",
+      "action_plan": {
+        "immediate_actions": [],
+        "short_term_actions": [],
+        "long_term_actions": [
+          "Include in next scheduled maintenance",
+          "Continue routine monitoring"
+        ],
+        "resources_needed": [
+          "Routine crew"
+        ],
+        "estimated_downtime_hours": 1
+      },
+      "validated": true,
+      "overall_confidence": 0.683,
+      "consolidated_recommendations": [
+        "Continue monitoring",
+        "Standard maintenance protocol sufficient",
+        "Priority: LOW",
+        "Execute within: 30 days",
+        "Estimated downtime: 1 hours",
+        "Analysis validated - proceed with recommendations"
+      ]
+    }
+  },
+  {
+    "equipment_id": "EQ06131",
+    "timestamp": "2025-12-07T13:05:51.546960",
+    "agent_results": {
+      "data_analyst": {
+        "agent_name": "Data Analyst Agent",
+        "timestamp": "2025-12-07T13:05:51.548973",
+        "analysis": {
+          "anomalies_detected": 0,
+          "anomaly_details": [],
+          "severity_score": 0,
+          "parameters_checked": 5
+        },
+        "confidence": 0.5,
+        "recommendations": [
+          "Continue monitoring"
+        ]
+      },
+      "domain_expert": {
+        "agent_name": "Domain Expert Agent",
+        "timestamp": "2025-12-07T13:05:51.548973",
+        "analysis": {
+          "equipment_type": "Compressor",
+          "risk_factors": [],
+          "risk_score": 0,
+          "expected_maintenance_interval": 90,
+          "common_failure_match": false
+        },
+        "confidence": 0.6,
+        "recommendations": [
+          "Standard maintenance protocol sufficient"
+        ]
+      },
+      "planner": {
+        "agent_name": "Planner Agent",
+        "timestamp": "2025-12-07T13:05:51.548973",
+        "analysis": {
+          "priority": "LOW",
+          "timeline": "30 days",
+          "combined_severity_score": 0.0,
+          "action_plan": {
+            "immediate_actions": [],
+            "short_term_actions": [],
+            "long_term_actions": [
+              "Include in next scheduled maintenance",
+              "Continue routine monitoring"
+            ],
+            "resources_needed": [
+              "Routine crew"
+            ],
+            "estimated_downtime_hours": 1
+          }
+        },
+        "confidence": 0.85,
+        "recommendations": [
+          "Priority: LOW",
+          "Execute within: 30 days",
+          "Estimated downtime: 1 hours"
+        ]
+      },
+      "validator": {
+        "agent_name": "Validator Agent",
+        "timestamp": "2025-12-07T13:05:51.548973",
+        "analysis": {
+          "validation_checks": {
+            "confidence_consistency": true,
+            "recommendation_alignment": true,
+            "severity_coherence": true,
+            "data_completeness": true
+          },
+          "checks_passed": 4,
+          "checks_total": 4,
+          "issues_found": [],
+          "average_confidence": 0.65,
+          "validation_passed": true
+        },
+        "confidence": 0.9,
+        "recommendations": [
+          "Analysis validated - proceed with recommendations"
+        ]
+      }
+    },
+    "final_decision": {
+      "severity": "LOW",
+      "timeline": "30 days",
+      "action_plan": {
+        "immediate_actions": [],
+        "short_term_actions": [],
+        "long_term_actions": [
+          "Include in next scheduled maintenance",
+          "Continue routine monitoring"
+        ],
+        "resources_needed": [
+          "Routine crew"
+        ],
+        "estimated_downtime_hours": 1
+      },
+      "validated": true,
+      "overall_confidence": 0.65,
+      "consolidated_recommendations": [
+        "Continue monitoring",
+        "Standard maintenance protocol sufficient",
+        "Priority: LOW",
+        "Execute within: 30 days",
+        "Estimated downtime: 1 hours",
+        "Analysis validated - proceed with recommendations"
+      ]
+    }
+  },
+  {
+    "equipment_id": "EQ03636",
+    "timestamp": "2025-12-07T13:05:51.548973",
+    "agent_results": {
+      "data_analyst": {
+        "agent_name": "Data Analyst Agent",
+        "timestamp": "2025-12-07T13:05:51.548973",
+        "analysis": {
+          "anomalies_detected": 1,
+          "anomaly_details": [
+            "Maintenance overdue: 181 days"
+          ],
+          "severity_score": 15,
+          "parameters_checked": 5
+        },
+        "confidence": 0.6,
+        "recommendations": [
+          "Continue monitoring"
+        ]
+      },
+      "domain_expert": {
+        "agent_name": "Domain Expert Agent",
+        "timestamp": "2025-12-07T13:05:51.548973",
+        "analysis": {
+          "equipment_type": "Pump",
+          "risk_factors": [
+            "Maintenance overdue by 61 days"
+          ],
+          "risk_score": 6.1,
+          "expected_maintenance_interval": 120,
+          "common_failure_match": false
+        },
+        "confidence": 0.6,
+        "recommendations": [
+          "Standard maintenance protocol sufficient"
+        ]
+      },
+      "planner": {
+        "agent_name": "Planner Agent",
+        "timestamp": "2025-12-07T13:05:51.548973",
+        "analysis": {
+          "priority": "LOW",
+          "timeline": "30 days",
+          "combined_severity_score": 10.55,
+          "action_plan": {
+            "immediate_actions": [],
+            "short_term_actions": [],
+            "long_term_actions": [
+              "Include in next scheduled maintenance",
+              "Continue routine monitoring"
+            ],
+            "resources_needed": [
+              "Routine crew"
+            ],
+            "estimated_downtime_hours": 1
+          }
+        },
+        "confidence": 0.85,
+        "recommendations": [
+          "Priority: LOW",
+          "Execute within: 30 days",
+          "Estimated downtime: 1 hours"
+        ]
+      },
+      "validator": {
+        "agent_name": "Validator Agent",
+        "timestamp": "2025-12-07T13:05:51.548973",
+        "analysis": {
+          "validation_checks": {
+            "confidence_consistency": true,
+            "recommendation_alignment": true,
+            "severity_coherence": true,
+            "data_completeness": true
+          },
+          "checks_passed": 4,
+          "checks_total": 4,
+          "issues_found": [],
+          "average_confidence": 0.683,
+          "validation_passed": true
+        },
+        "confidence": 0.9,
+        "recommendations": [
+          "Analysis validated - proceed with recommendations"
+        ]
+      }
+    },
+    "final_decision": {
+      "severity": "LOW",
+      "timeline": "30 days",
+      "action_plan": {
+        "immediate_actions": [],
+        "short_term_actions": [],
+        "long_term_actions": [
+          "Include in next scheduled maintenance",
+          "Continue routine monitoring"
+        ],
+        "resources_needed": [
+          "Routine crew"
+        ],
+        "estimated_downtime_hours": 1
+      },
+      "validated": true,
+      "overall_confidence": 0.683,
+      "consolidated_recommendations": [
+        "Continue monitoring",
+        "Standard maintenance protocol sufficient",
+        "Priority: LOW",
+        "Execute within: 30 days",
+        "Estimated downtime: 1 hours",
+        "Analysis validated - proceed with recommendations"
+      ]
+    }
+  },
+  {
+    "equipment_id": "EQ04208",
+    "timestamp": "2025-12-07T13:05:51.550142",
+    "agent_results": {
+      "data_analyst": {
+        "agent_name": "Data Analyst Agent",
+        "timestamp": "2025-12-07T13:05:51.550142",
+        "analysis": {
+          "anomalies_detected": 2,
+          "anomaly_details": [
+            "tool_wear_min: 218.0 (above threshold by 9.0%)",
+            "Maintenance overdue: 207 days"
+          ],
+          "severity_score": 24.0,
+          "parameters_checked": 5
+        },
+        "confidence": 0.7,
+        "recommendations": [
+          "Continue monitoring"
+        ]
+      },
+      "domain_expert": {
+        "agent_name": "Domain Expert Agent",
+        "timestamp": "2025-12-07T13:05:51.550142",
+        "analysis": {
+          "equipment_type": "Pump",
+          "risk_factors": [
+            "Maintenance overdue by 87 days"
+          ],
+          "risk_score": 8.7,
+          "expected_maintenance_interval": 120,
+          "common_failure_match": false
+        },
+        "confidence": 0.6,
+        "recommendations": [
+          "Standard maintenance protocol sufficient"
+        ]
+      },
+      "planner": {
+        "agent_name": "Planner Agent",
+        "timestamp": "2025-12-07T13:05:51.550142",
+        "analysis": {
+          "priority": "LOW",
+          "timeline": "30 days",
+          "combined_severity_score": 16.35,
+          "action_plan": {
+            "immediate_actions": [],
+            "short_term_actions": [],
+            "long_term_actions": [
+              "Include in next scheduled maintenance",
+              "Continue routine monitoring"
+            ],
+            "resources_needed": [
+              "Routine crew"
+            ],
+            "estimated_downtime_hours": 1
+          }
+        },
+        "confidence": 0.85,
+        "recommendations": [
+          "Priority: LOW",
+          "Execute within: 30 days",
+          "Estimated downtime: 1 hours"
+        ]
+      },
+      "validator": {
+        "agent_name": "Validator Agent",
+        "timestamp": "2025-12-07T13:05:51.550142",
+        "analysis": {
+          "validation_checks": {
+            "confidence_consistency": true,
+            "recommendation_alignment": true,
+            "severity_coherence": true,
+            "data_completeness": true
+          },
+          "checks_passed": 4,
+          "checks_total": 4,
+          "issues_found": [],
+          "average_confidence": 0.717,
+          "validation_passed": true
+        },
+        "confidence": 0.9,
+        "recommendations": [
+          "Analysis validated - proceed with recommendations"
+        ]
+      }
+    },
+    "final_decision": {
+      "severity": "LOW",
+      "timeline": "30 days",
+      "action_plan": {
+        "immediate_actions": [],
+        "short_term_actions": [],
+        "long_term_actions": [
+          "Include in next scheduled maintenance",
+          "Continue routine monitoring"
+        ],
+        "resources_needed": [
+          "Routine crew"
+        ],
+        "estimated_downtime_hours": 1
+      },
+      "validated": true,
+      "overall_confidence": 0.717,
+      "consolidated_recommendations": [
+        "Continue monitoring",
+        "Standard maintenance protocol sufficient",
+        "Priority: LOW",
+        "Execute within: 30 days",
+        "Estimated downtime: 1 hours",
+        "Analysis validated - proceed with recommendations"
+      ]
+    }
+  },
+  {
+    "equipment_id": "EQ04817",
+    "timestamp": "2025-12-07T13:05:51.550142",
+    "agent_results": {
+      "data_analyst": {
+        "agent_name": "Data Analyst Agent",
+        "timestamp": "2025-12-07T13:05:51.550142",
+        "analysis": {
+          "anomalies_detected": 1,
+          "anomaly_details": [
+            "tool_wear_min: 215.0 (above threshold by 7.5%)"
+          ],
+          "severity_score": 7.5,
+          "parameters_checked": 5
+        },
+        "confidence": 0.6,
+        "recommendations": [
+          "Continue monitoring"
+        ]
+      },
+      "domain_expert": {
+        "agent_name": "Domain Expert Agent",
+        "timestamp": "2025-12-07T13:05:51.550142",
+        "analysis": {
+          "equipment_type": "Compressor",
+          "risk_factors": [],
+          "risk_score": 0,
+          "expected_maintenance_interval": 90,
+          "common_failure_match": false
+        },
+        "confidence": 0.6,
+        "recommendations": [
+          "Standard maintenance protocol sufficient"
+        ]
+      },
+      "planner": {
+        "agent_name": "Planner Agent",
+        "timestamp": "2025-12-07T13:05:51.550142",
+        "analysis": {
+          "priority": "LOW",
+          "timeline": "30 days",
+          "combined_severity_score": 3.75,
+          "action_plan": {
+            "immediate_actions": [],
+            "short_term_actions": [],
+            "long_term_actions": [
+              "Include in next scheduled maintenance",
+              "Continue routine monitoring"
+            ],
+            "resources_needed": [
+              "Routine crew"
+            ],
+            "estimated_downtime_hours": 1
+          }
+        },
+        "confidence": 0.85,
+        "recommendations": [
+          "Priority: LOW",
+          "Execute within: 30 days",
+          "Estimated downtime: 1 hours"
+        ]
+      },
+      "validator": {
+        "agent_name": "Validator Agent",
+        "timestamp": "2025-12-07T13:05:51.550142",
+        "analysis": {
+          "validation_checks": {
+            "confidence_consistency": true,
+            "recommendation_alignment": true,
+            "severity_coherence": true,
+            "data_completeness": true
+          },
+          "checks_passed": 4,
+          "checks_total": 4,
+          "issues_found": [],
+          "average_confidence": 0.683,
+          "validation_passed": true
+        },
+        "confidence": 0.9,
+        "recommendations": [
+          "Analysis validated - proceed with recommendations"
+        ]
+      }
+    },
+    "final_decision": {
+      "severity": "LOW",
+      "timeline": "30 days",
+      "action_plan": {
+        "immediate_actions": [],
+        "short_term_actions": [],
+        "long_term_actions": [
+          "Include in next scheduled maintenance",
+          "Continue routine monitoring"
+        ],
+        "resources_needed": [
+          "Routine crew"
+        ],
+        "estimated_downtime_hours": 1
+      },
+      "validated": true,
+      "overall_confidence": 0.683,
+      "consolidated_recommendations": [
+        "Continue monitoring",
+        "Standard maintenance protocol sufficient",
+        "Priority: LOW",
+        "Execute within: 30 days",
+        "Estimated downtime: 1 hours",
+        "Analysis validated - proceed with recommendations"
+      ]
+    }
+  }
+]

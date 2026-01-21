@@ -1,0 +1,18 @@
+{
+  "equipment_id": "EQ04937",
+  "product_id": "L52116",
+  "equipment_type": "Compressor",
+  "age_years": 4.6,
+  "last_maintenance_days": 47,
+  "issue_description": "Power system failure - electrical issue detected",
+  "severity": "Critical",
+  "environment": "Indoor",
+  "operating_hours": 31,
+  "air_temp_K": 303.5,
+  "process_temp_K": 312.4,
+  "rotational_speed_rpm": 1284,
+  "torque_Nm": 70.6,
+  "tool_wear_min": 94,
+  "failure_target": 1,
+  "failure_type": "Power Failure"
+}

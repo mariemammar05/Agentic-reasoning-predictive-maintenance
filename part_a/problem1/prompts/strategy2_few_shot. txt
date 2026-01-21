@@ -1,0 +1,84 @@
+You are an industrial maintenance expert AI assistant trained on real maintenance cases.
+
+**Task:** Based on the examples below, analyze the new equipment data and provide a maintenance recommendation.
+
+======================================================================
+EXAMPLE CASES
+======================================================================
+
+
+--- Example Low Severity ---
+Equipment: Compressor (Age: 2.2 years)
+Issue: Normal operation - routine inspection scheduled
+Operating Hours: 35 | Last Maintenance: 62 days ago
+Technical: Temp=301.0K, Speed=1473 RPM, Torque=44.2 Nm
+
+EXPERT RESPONSE:
+SEVERITY: Low
+ACTION: Schedule routine inspection within 30 days
+ROOT CAUSE: Normal operational wear
+PREVENTION: Continue regular maintenance schedule
+
+
+--- Example Medium Severity ---
+Equipment: Pump (Age: 2.9 years)
+Issue: Tool degradation exceeds acceptable threshold
+Operating Hours: 41 | Last Maintenance: 207 days ago
+Technical: Temp=302.3K, Speed=1710 RPM, Torque=30.4 Nm
+
+EXPERT RESPONSE:
+SEVERITY: Medium
+ACTION: Inspect within 7 days, prepare replacement parts
+ROOT CAUSE: Accelerated tool wear due to extended operation
+PREVENTION: Reduce operating hours, increase maintenance frequency
+
+
+--- Example High Severity ---
+Equipment: Compressor (Age: 1.9 years)
+Issue: Excessive mechanical load - stress beyond limits
+Operating Hours: 33 | Last Maintenance: 250 days ago
+Technical: Temp=299.4K, Speed=1376 RPM, Torque=53.9 Nm
+
+EXPERT RESPONSE:
+SEVERITY: High
+ACTION: Immediate inspection required within 24 hours
+ROOT CAUSE: Thermal stress from inadequate cooling
+PREVENTION: Upgrade cooling system, monitor temperature closely
+
+
+--- Example Critical Severity ---
+Equipment: Compressor (Age: 3.7 years)
+Issue: Power system failure - electrical issue detected
+Operating Hours: 34 | Last Maintenance: 81 days ago
+Technical: Temp=300.8K, Speed=1405 RPM, Torque=61.2 Nm
+
+EXPERT RESPONSE:
+SEVERITY: Critical
+ACTION: IMMEDIATE SHUTDOWN - Inspect NOW before restart
+ROOT CAUSE: Critical system failure risk
+PREVENTION: Complete system overhaul, replace critical components
+
+
+======================================================================
+NEW CASE TO ANALYZE
+======================================================================
+
+Equipment: Compressor (ID: EQ04212)
+Age: 3.1 years
+Operating Hours: 32 hours
+Last Maintenance: 152 days ago
+Environment: Indoor
+
+**Current Issue:**
+Overheating detected - cooling system malfunction
+
+**Technical Parameters:**
+Air Temp: 302.1 K | Process Temp: 310.7 K
+Rotational Speed: 1314 RPM | Torque: 52.8 Nm
+Tool Wear: 8 minutes
+
+**Based on the examples above, provide your expert response:**
+SEVERITY:
+ACTION:
+ROOT CAUSE:
+PREVENTION:

@@ -1,0 +1,123 @@
+{
+  "equipment_id": "EQ08196",
+  "timestamp": "2025-12-07T13:05:13.135983",
+  "agent_results": {
+    "data_analyst": {
+      "agent_name": "Data Analyst Agent",
+      "timestamp": "2025-12-07T13:05:13.135983",
+      "analysis": {
+        "anomalies_detected": 3,
+        "anomaly_details": [
+          "torque_Nm: 53.9 (above threshold by 7.8%)",
+          "tool_wear_min: 215.0 (above threshold by 7.5%)",
+          "Maintenance overdue: 250 days"
+        ],
+        "severity_score": 30.3,
+        "parameters_checked": 5
+      },
+      "confidence": 0.8,
+      "recommendations": [
+        "Schedule maintenance within 7 days"
+      ]
+    },
+    "domain_expert": {
+      "agent_name": "Domain Expert Agent",
+      "timestamp": "2025-12-07T13:05:13.135983",
+      "analysis": {
+        "equipment_type": "Compressor",
+        "risk_factors": [
+          "Maintenance overdue by 160 days"
+        ],
+        "risk_score": 16.0,
+        "expected_maintenance_interval": 90,
+        "common_failure_match": false
+      },
+      "confidence": 0.6,
+      "recommendations": [
+        "Standard maintenance protocol sufficient"
+      ]
+    },
+    "planner": {
+      "agent_name": "Planner Agent",
+      "timestamp": "2025-12-07T13:05:13.135983",
+      "analysis": {
+        "priority": "MEDIUM",
+        "timeline": "3-7 days",
+        "combined_severity_score": 23.15,
+        "action_plan": {
+          "immediate_actions": [],
+          "short_term_actions": [
+            "Schedule maintenance window",
+            "Perform detailed inspection",
+            "Update maintenance logs"
+          ],
+          "long_term_actions": [
+            "Review maintenance schedule",
+            "Consider preventive upgrades"
+          ],
+          "resources_needed": [
+            "Standard maintenance crew"
+          ],
+          "estimated_downtime_hours": 2
+        }
+      },
+      "confidence": 0.85,
+      "recommendations": [
+        "Priority: MEDIUM",
+        "Execute within: 3-7 days",
+        "Estimated downtime: 2 hours"
+      ]
+    },
+    "validator": {
+      "agent_name": "Validator Agent",
+      "timestamp": "2025-12-07T13:05:13.146324",
+      "analysis": {
+        "validation_checks": {
+          "confidence_consistency": true,
+          "recommendation_alignment": true,
+          "severity_coherence": true,
+          "data_completeness": true
+        },
+        "checks_passed": 4,
+        "checks_total": 4,
+        "issues_found": [],
+        "average_confidence": 0.75,
+        "validation_passed": true
+      },
+      "confidence": 0.9,
+      "recommendations": [
+        "Analysis validated - proceed with recommendations"
+      ]
+    }
+  },
+  "final_decision": {
+    "severity": "MEDIUM",
+    "timeline": "3-7 days",
+    "action_plan": {
+      "immediate_actions": [],
+      "short_term_actions": [
+        "Schedule maintenance window",
+        "Perform detailed inspection",
+        "Update maintenance logs"
+      ],
+      "long_term_actions": [
+        "Review maintenance schedule",
+        "Consider preventive upgrades"
+      ],
+      "resources_needed": [
+        "Standard maintenance crew"
+      ],
+      "estimated_downtime_hours": 2
+    },
+    "validated": true,
+    "overall_confidence": 0.75,
+    "consolidated_recommendations": [
+      "Schedule maintenance within 7 days",
+      "Standard maintenance protocol sufficient",
+      "Priority: MEDIUM",
+      "Execute within: 3-7 days",
+      "Estimated downtime: 2 hours",
+      "Analysis validated - proceed with recommendations"
+    ]
+  }
+}

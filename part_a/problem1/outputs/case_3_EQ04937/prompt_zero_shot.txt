@@ -1,0 +1,30 @@
+You are an industrial maintenance expert AI assistant.  
+
+**Task:** Analyze the equipment data below and provide a maintenance recommendation.
+
+**Equipment Information:**
+- Equipment ID: EQ04937
+- Type: Compressor
+- Age: 4.6 years
+- Operating Hours: 31 hours
+- Last Maintenance: 47 days ago
+- Environment: Indoor
+
+**Current Issue:**
+Power system failure - electrical issue detected
+
+**Technical Parameters:**
+- Air Temperature: 303.5 K
+- Process Temperature: 312.4 K
+- Rotational Speed: 1284 RPM
+- Torque: 70.6 Nm
+- Tool Wear: 94 minutes
+
+**Instructions:**
+Provide a structured maintenance recommendation including:
+1. Severity assessment (Low/Medium/High/Critical)
+2. Immediate actions required
+3. Root cause analysis
+4. Preventive measures
+
+**Response:**

@@ -1,0 +1,65 @@
+{
+  "Strategy 1: Zero-Shot": {
+    "Description": "Prompt direct sans exemples, contexte minimal",
+    "Avantages": [
+      "Simple et rapide à créer",
+      "Pas besoin d'exemples annotés",
+      "Flexible pour nouveaux cas",
+      "Faible coût en tokens"
+    ],
+    "Inconvénients": [
+      "Peut manquer de cohérence",
+      "Dépend fortement du modèle pré-entraîné",
+      "Résultats variables selon les cas",
+      "Moins de contrôle sur le format de sortie"
+    ],
+    "Use Cases": [
+      "Tests rapides",
+      "Cas simples et bien définis",
+      "Quand peu d'exemples disponibles"
+    ],
+    "Tokens Estimés": "~400-500 tokens"
+  },
+  "Strategy 2: Few-Shot": {
+    "Description": "Prompt avec exemples annotés pour chaque sévérité",
+    "Avantages": [
+      "Améliore la cohérence des réponses",
+      "Guide le modèle vers le format souhaité",
+      "Meilleure précision sur cas similaires",
+      "Adapte le ton et le style"
+    ],
+    "Inconvénients": [
+      "Nécessite des exemples de qualité",
+      "Coût élevé en tokens",
+      "Risque de biais vers les exemples",
+      "Moins flexible pour cas atypiques"
+    ],
+    "Use Cases": [
+      "Tâches avec format standardisé",
+      "Quand des exemples annotés existent",
+      "Pour améliorer la précision"
+    ],
+    "Tokens Estimés": "~1200-1500 tokens"
+  },
+  "Strategy 3: Chain-of-Thought": {
+    "Description": "Raisonnement structuré étape par étape",
+    "Avantages": [
+      "Raisonnement transparent et explicable",
+      "Meilleure performance sur tâches complexes",
+      "Décompose le problème méthodiquement",
+      "Facilite le debugging et validation"
+    ],
+    "Inconvénients": [
+      "Très coûteux en tokens",
+      "Réponses plus longues",
+      "Peut être verbeux",
+      "Nécessite un modèle capable de raisonnement"
+    ],
+    "Use Cases": [
+      "Décisions critiques nécessitant justification",
+      "Problèmes complexes multi-facteurs",
+      "Audit et conformité"
+    ],
+    "Tokens Estimés": "~800-1000 tokens"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "equipment_id": "EQ06667",
+  "product_id": "L53846",
+  "equipment_type": "Compressor",
+  "age_years": 2.0,
+  "last_maintenance_days": 259,
+  "issue_description": "Normal operation - routine inspection scheduled",
+  "severity": "Low",
+  "environment": "Indoor",
+  "operating_hours": 34,
+  "air_temp_K": 301.3,
+  "process_temp_K": 310.4,
+  "rotational_speed_rpm": 1414,
+  "torque_Nm": 51.4,
+  "tool_wear_min": 199,
+  "failure_target": 0,
+  "failure_type": "No Failure"
+}

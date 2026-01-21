@@ -1,0 +1,1214 @@
+[
+  {
+    "summary": {
+      "equipment_id": "EQ06249",
+      "runs": 7,
+      "majority_priority": "LOW",
+      "majority_timeline": "30 days",
+      "mean_confidence": 0.7072857142857142,
+      "validation_rate": 1.0,
+      "priorities_distribution": {
+        "LOW": 7
+      },
+      "timeline_distribution": {
+        "30 days": 7
+      },
+      "aggregated_action_plan": {
+        "immediate_actions": [],
+        "short_term_actions": [],
+        "long_term_actions": [
+          "Include in next scheduled maintenance",
+          "Continue routine monitoring"
+        ],
+        "resources_needed": [
+          "Routine crew"
+        ],
+        "estimated_downtime_hours": 1.0
+      }
+    },
+    "runs": [
+      {
+        "severity": "LOW",
+        "timeline": "30 days",
+        "action_plan": {
+          "immediate_actions": [],
+          "short_term_actions": [],
+          "long_term_actions": [
+            "Include in next scheduled maintenance",
+            "Continue routine monitoring"
+          ],
+          "resources_needed": [
+            "Routine crew"
+          ],
+          "estimated_downtime_hours": 1
+        },
+        "validated": true,
+        "overall_confidence": 0.717,
+        "consolidated_recommendations": [
+          "Schedule maintenance within 7 days",
+          "Standard maintenance protocol sufficient",
+          "Priority: LOW",
+          "Execute within: 30 days",
+          "Estimated downtime: 1 hours",
+          "Analysis validated - proceed with recommendations"
+        ]
+      },
+      {
+        "severity": "LOW",
+        "timeline": "30 days",
+        "action_plan": {
+          "immediate_actions": [],
+          "short_term_actions": [],
+          "long_term_actions": [
+            "Include in next scheduled maintenance",
+            "Continue routine monitoring"
+          ],
+          "resources_needed": [
+            "Routine crew"
+          ],
+          "estimated_downtime_hours": 1
+        },
+        "validated": true,
+        "overall_confidence": 0.683,
+        "consolidated_recommendations": [
+          "Continue monitoring",
+          "Standard maintenance protocol sufficient",
+          "Priority: LOW",
+          "Execute within: 30 days",
+          "Estimated downtime: 1 hours",
+          "Analysis validated - proceed with recommendations"
+        ]
+      },
+      {
+        "severity": "LOW",
+        "timeline": "30 days",
+        "action_plan": {
+          "immediate_actions": [],
+          "short_term_actions": [],
+          "long_term_actions": [
+            "Include in next scheduled maintenance",
+            "Continue routine monitoring"
+          ],
+          "resources_needed": [
+            "Routine crew"
+          ],
+          "estimated_downtime_hours": 1
+        },
+        "validated": true,
+        "overall_confidence": 0.717,
+        "consolidated_recommendations": [
+          "Continue monitoring",
+          "Standard maintenance protocol sufficient",
+          "Priority: LOW",
+          "Execute within: 30 days",
+          "Estimated downtime: 1 hours",
+          "Analysis validated - proceed with recommendations"
+        ]
+      },
+      {
+        "severity": "LOW",
+        "timeline": "30 days",
+        "action_plan": {
+          "immediate_actions": [],
+          "short_term_actions": [],
+          "long_term_actions": [
+            "Include in next scheduled maintenance",
+            "Continue routine monitoring"
+          ],
+          "resources_needed": [
+            "Routine crew"
+          ],
+          "estimated_downtime_hours": 1
+        },
+        "validated": true,
+        "overall_confidence": 0.717,
+        "consolidated_recommendations": [
+          "Continue monitoring",
+          "Standard maintenance protocol sufficient",
+          "Priority: LOW",
+          "Execute within: 30 days",
+          "Estimated downtime: 1 hours",
+          "Analysis validated - proceed with recommendations"
+        ]
+      },
+      {
+        "severity": "LOW",
+        "timeline": "30 days",
+        "action_plan": {
+          "immediate_actions": [],
+          "short_term_actions": [],
+          "long_term_actions": [
+            "Include in next scheduled maintenance",
+            "Continue routine monitoring"
+          ],
+          "resources_needed": [
+            "Routine crew"
+          ],
+          "estimated_downtime_hours": 1
+        },
+        "validated": true,
+        "overall_confidence": 0.683,
+        "consolidated_recommendations": [
+          "Continue monitoring",
+          "Standard maintenance protocol sufficient",
+          "Priority: LOW",
+          "Execute within: 30 days",
+          "Estimated downtime: 1 hours",
+          "Analysis validated - proceed with recommendations"
+        ]
+      },
+      {
+        "severity": "LOW",
+        "timeline": "30 days",
+        "action_plan": {
+          "immediate_actions": [],
+          "short_term_actions": [],
+          "long_term_actions": [
+            "Include in next scheduled maintenance",
+            "Continue routine monitoring"
+          ],
+          "resources_needed": [
+            "Routine crew"
+          ],
+          "estimated_downtime_hours": 1
+        },
+        "validated": true,
+        "overall_confidence": 0.717,
+        "consolidated_recommendations": [
+          "Continue monitoring",
+          "Standard maintenance protocol sufficient",
+          "Priority: LOW",
+          "Execute within: 30 days",
+          "Estimated downtime: 1 hours",
+          "Analysis validated - proceed with recommendations"
+        ]
+      },
+      {
+        "severity": "LOW",
+        "timeline": "30 days",
+        "action_plan": {
+          "immediate_actions": [],
+          "short_term_actions": [],
+          "long_term_actions": [
+            "Include in next scheduled maintenance",
+            "Continue routine monitoring"
+          ],
+          "resources_needed": [
+            "Routine crew"
+          ],
+          "estimated_downtime_hours": 1
+        },
+        "validated": true,
+        "overall_confidence": 0.717,
+        "consolidated_recommendations": [
+          "Continue monitoring",
+          "Standard maintenance protocol sufficient",
+          "Priority: LOW",
+          "Execute within: 30 days",
+          "Estimated downtime: 1 hours",
+          "Analysis validated - proceed with recommendations"
+        ]
+      }
+    ]
+  },
+  {
+    "summary": {
+      "equipment_id": "EQ01497",
+      "runs": 7,
+      "majority_priority": "MEDIUM",
+      "majority_timeline": "3-7 days",
+      "mean_confidence": 0.7024285714285714,
+      "validation_rate": 1.0,
+      "priorities_distribution": {
+        "MEDIUM": 5,
+        "LOW": 2
+      },
+      "timeline_distribution": {
+        "3-7 days": 5,
+        "30 days": 2
+      },
+      "aggregated_action_plan": {
+        "immediate_actions": [],
+        "short_term_actions": [
+          "Schedule maintenance window",
+          "Perform detailed inspection",
+          "Update maintenance logs"
+        ],
+        "long_term_actions": [
+          "Review maintenance schedule",
+          "Consider preventive upgrades",
+          "Include in next scheduled maintenance",
+          "Continue routine monitoring"
+        ],
+        "resources_needed": [
+          "Standard maintenance crew",
+          "Routine crew"
+        ],
+        "estimated_downtime_hours": 1.7142857142857142
+      }
+    },
+    "runs": [
+      {
+        "severity": "MEDIUM",
+        "timeline": "3-7 days",
+        "action_plan": {
+          "immediate_actions": [],
+          "short_term_actions": [
+            "Schedule maintenance window",
+            "Perform detailed inspection",
+            "Update maintenance logs"
+          ],
+          "long_term_actions": [
+            "Review maintenance schedule",
+            "Consider preventive upgrades"
+          ],
+          "resources_needed": [
+            "Standard maintenance crew"
+          ],
+          "estimated_downtime_hours": 2
+        },
+        "validated": true,
+        "overall_confidence": 0.717,
+        "consolidated_recommendations": [
+          "Schedule maintenance within 7 days",
+          "Standard maintenance protocol sufficient",
+          "Priority: MEDIUM",
+          "Execute within: 3-7 days",
+          "Estimated downtime: 2 hours",
+          "Analysis validated - proceed with recommendations"
+        ]
+      },
+      {
+        "severity": "MEDIUM",
+        "timeline": "3-7 days",
+        "action_plan": {
+          "immediate_actions": [],
+          "short_term_actions": [
+            "Schedule maintenance window",
+            "Perform detailed inspection",
+            "Update maintenance logs"
+          ],
+          "long_term_actions": [
+            "Review maintenance schedule",
+            "Consider preventive upgrades"
+          ],
+          "resources_needed": [
+            "Standard maintenance crew"
+          ],
+          "estimated_downtime_hours": 2
+        },
+        "validated": true,
+        "overall_confidence": 0.683,
+        "consolidated_recommendations": [
+          "Schedule maintenance within 7 days",
+          "Standard maintenance protocol sufficient",
+          "Priority: MEDIUM",
+          "Execute within: 3-7 days",
+          "Estimated downtime: 2 hours",
+          "Analysis validated - proceed with recommendations"
+        ]
+      },
+      {
+        "severity": "MEDIUM",
+        "timeline": "3-7 days",
+        "action_plan": {
+          "immediate_actions": [],
+          "short_term_actions": [
+            "Schedule maintenance window",
+            "Perform detailed inspection",
+            "Update maintenance logs"
+          ],
+          "long_term_actions": [
+            "Review maintenance schedule",
+            "Consider preventive upgrades"
+          ],
+          "resources_needed": [
+            "Standard maintenance crew"
+          ],
+          "estimated_downtime_hours": 2
+        },
+        "validated": true,
+        "overall_confidence": 0.717,
+        "consolidated_recommendations": [
+          "Schedule maintenance within 7 days",
+          "Standard maintenance protocol sufficient",
+          "Priority: MEDIUM",
+          "Execute within: 3-7 days",
+          "Estimated downtime: 2 hours",
+          "Analysis validated - proceed with recommendations"
+        ]
+      },
+      {
+        "severity": "MEDIUM",
+        "timeline": "3-7 days",
+        "action_plan": {
+          "immediate_actions": [],
+          "short_term_actions": [
+            "Schedule maintenance window",
+            "Perform detailed inspection",
+            "Update maintenance logs"
+          ],
+          "long_term_actions": [
+            "Review maintenance schedule",
+            "Consider preventive upgrades"
+          ],
+          "resources_needed": [
+            "Standard maintenance crew"
+          ],
+          "estimated_downtime_hours": 2
+        },
+        "validated": true,
+        "overall_confidence": 0.717,
+        "consolidated_recommendations": [
+          "Schedule maintenance within 7 days",
+          "Standard maintenance protocol sufficient",
+          "Priority: MEDIUM",
+          "Execute within: 3-7 days",
+          "Estimated downtime: 2 hours",
+          "Analysis validated - proceed with recommendations"
+        ]
+      },
+      {
+        "severity": "LOW",
+        "timeline": "30 days",
+        "action_plan": {
+          "immediate_actions": [],
+          "short_term_actions": [],
+          "long_term_actions": [
+            "Include in next scheduled maintenance",
+            "Continue routine monitoring"
+          ],
+          "resources_needed": [
+            "Routine crew"
+          ],
+          "estimated_downtime_hours": 1
+        },
+        "validated": true,
+        "overall_confidence": 0.683,
+        "consolidated_recommendations": [
+          "Schedule maintenance within 7 days",
+          "Standard maintenance protocol sufficient",
+          "Priority: LOW",
+          "Execute within: 30 days",
+          "Estimated downtime: 1 hours",
+          "Analysis validated - proceed with recommendations"
+        ]
+      },
+      {
+        "severity": "MEDIUM",
+        "timeline": "3-7 days",
+        "action_plan": {
+          "immediate_actions": [],
+          "short_term_actions": [
+            "Schedule maintenance window",
+            "Perform detailed inspection",
+            "Update maintenance logs"
+          ],
+          "long_term_actions": [
+            "Review maintenance schedule",
+            "Consider preventive upgrades"
+          ],
+          "resources_needed": [
+            "Standard maintenance crew"
+          ],
+          "estimated_downtime_hours": 2
+        },
+        "validated": true,
+        "overall_confidence": 0.717,
+        "consolidated_recommendations": [
+          "Schedule maintenance within 7 days",
+          "Standard maintenance protocol sufficient",
+          "Priority: MEDIUM",
+          "Execute within: 3-7 days",
+          "Estimated downtime: 2 hours",
+          "Analysis validated - proceed with recommendations"
+        ]
+      },
+      {
+        "severity": "LOW",
+        "timeline": "30 days",
+        "action_plan": {
+          "immediate_actions": [],
+          "short_term_actions": [],
+          "long_term_actions": [
+            "Include in next scheduled maintenance",
+            "Continue routine monitoring"
+          ],
+          "resources_needed": [
+            "Routine crew"
+          ],
+          "estimated_downtime_hours": 1
+        },
+        "validated": true,
+        "overall_confidence": 0.683,
+        "consolidated_recommendations": [
+          "Schedule maintenance within 7 days",
+          "Standard maintenance protocol sufficient",
+          "Priority: LOW",
+          "Execute within: 30 days",
+          "Estimated downtime: 1 hours",
+          "Analysis validated - proceed with recommendations"
+        ]
+      }
+    ]
+  },
+  {
+    "summary": {
+      "equipment_id": "EQ06679",
+      "runs": 7,
+      "majority_priority": "MEDIUM",
+      "majority_timeline": "3-7 days",
+      "mean_confidence": 0.7499999999999999,
+      "validation_rate": 1.0,
+      "priorities_distribution": {
+        "MEDIUM": 4,
+        "HIGH": 3
+      },
+      "timeline_distribution": {
+        "3-7 days": 4,
+        "24-48 hours": 3
+      },
+      "aggregated_action_plan": {
+        "immediate_actions": [
+          "Reduce operating load to 50%",
+          "Increase monitoring frequency"
+        ],
+        "short_term_actions": [
+          "Schedule maintenance window",
+          "Perform detailed inspection",
+          "Update maintenance logs",
+          "Schedule inspection within 48h",
+          "Order replacement parts",
+          "Prepare maintenance procedure"
+        ],
+        "long_term_actions": [
+          "Review maintenance schedule",
+          "Consider preventive upgrades"
+        ],
+        "resources_needed": [
+          "Standard maintenance crew",
+          "Maintenance team",
+          "Inspection tools"
+        ],
+        "estimated_downtime_hours": 2.857142857142857
+      }
+    },
+    "runs": [
+      {
+        "severity": "MEDIUM",
+        "timeline": "3-7 days",
+        "action_plan": {
+          "immediate_actions": [],
+          "short_term_actions": [
+            "Schedule maintenance window",
+            "Perform detailed inspection",
+            "Update maintenance logs"
+          ],
+          "long_term_actions": [
+            "Review maintenance schedule",
+            "Consider preventive upgrades"
+          ],
+          "resources_needed": [
+            "Standard maintenance crew"
+          ],
+          "estimated_downtime_hours": 2
+        },
+        "validated": true,
+        "overall_confidence": 0.75,
+        "consolidated_recommendations": [
+          "Schedule maintenance within 7 days",
+          "Schedule specialized Pump maintenance",
+          "Priority: MEDIUM",
+          "Execute within: 3-7 days",
+          "Estimated downtime: 2 hours",
+          "Analysis validated - proceed with recommendations"
+        ]
+      },
+      {
+        "severity": "MEDIUM",
+        "timeline": "3-7 days",
+        "action_plan": {
+          "immediate_actions": [],
+          "short_term_actions": [
+            "Schedule maintenance window",
+            "Perform detailed inspection",
+            "Update maintenance logs"
+          ],
+          "long_term_actions": [
+            "Review maintenance schedule",
+            "Consider preventive upgrades"
+          ],
+          "resources_needed": [
+            "Standard maintenance crew"
+          ],
+          "estimated_downtime_hours": 2
+        },
+        "validated": true,
+        "overall_confidence": 0.75,
+        "consolidated_recommendations": [
+          "Schedule maintenance within 7 days",
+          "Schedule specialized Pump maintenance",
+          "Priority: MEDIUM",
+          "Execute within: 3-7 days",
+          "Estimated downtime: 2 hours",
+          "Analysis validated - proceed with recommendations"
+        ]
+      },
+      {
+        "severity": "HIGH",
+        "timeline": "24-48 hours",
+        "action_plan": {
+          "immediate_actions": [
+            "Reduce operating load to 50%",
+            "Increase monitoring frequency"
+          ],
+          "short_term_actions": [
+            "Schedule inspection within 48h",
+            "Order replacement parts",
+            "Prepare maintenance procedure"
+          ],
+          "long_term_actions": [],
+          "resources_needed": [
+            "Maintenance team",
+            "Inspection tools"
+          ],
+          "estimated_downtime_hours": 4
+        },
+        "validated": true,
+        "overall_confidence": 0.783,
+        "consolidated_recommendations": [
+          "Priority: HIGH",
+          "Schedule maintenance within 7 days",
+          "Schedule specialized Pump maintenance",
+          "Execute within: 24-48 hours",
+          "Estimated downtime: 4 hours",
+          "Analysis validated - proceed with recommendations"
+        ]
+      },
+      {
+        "severity": "HIGH",
+        "timeline": "24-48 hours",
+        "action_plan": {
+          "immediate_actions": [
+            "Reduce operating load to 50%",
+            "Increase monitoring frequency"
+          ],
+          "short_term_actions": [
+            "Schedule inspection within 48h",
+            "Order replacement parts",
+            "Prepare maintenance procedure"
+          ],
+          "long_term_actions": [],
+          "resources_needed": [
+            "Maintenance team",
+            "Inspection tools"
+          ],
+          "estimated_downtime_hours": 4
+        },
+        "validated": true,
+        "overall_confidence": 0.75,
+        "consolidated_recommendations": [
+          "Priority: HIGH",
+          "Schedule maintenance within 7 days",
+          "Schedule specialized Pump maintenance",
+          "Execute within: 24-48 hours",
+          "Estimated downtime: 4 hours",
+          "Analysis validated - proceed with recommendations"
+        ]
+      },
+      {
+        "severity": "HIGH",
+        "timeline": "24-48 hours",
+        "action_plan": {
+          "immediate_actions": [
+            "Reduce operating load to 50%",
+            "Increase monitoring frequency"
+          ],
+          "short_term_actions": [
+            "Schedule inspection within 48h",
+            "Order replacement parts",
+            "Prepare maintenance procedure"
+          ],
+          "long_term_actions": [],
+          "resources_needed": [
+            "Maintenance team",
+            "Inspection tools"
+          ],
+          "estimated_downtime_hours": 4
+        },
+        "validated": true,
+        "overall_confidence": 0.783,
+        "consolidated_recommendations": [
+          "Priority: HIGH",
+          "Schedule maintenance within 7 days",
+          "Schedule specialized Pump maintenance",
+          "Execute within: 24-48 hours",
+          "Estimated downtime: 4 hours",
+          "Analysis validated - proceed with recommendations"
+        ]
+      },
+      {
+        "severity": "MEDIUM",
+        "timeline": "3-7 days",
+        "action_plan": {
+          "immediate_actions": [],
+          "short_term_actions": [
+            "Schedule maintenance window",
+            "Perform detailed inspection",
+            "Update maintenance logs"
+          ],
+          "long_term_actions": [
+            "Review maintenance schedule",
+            "Consider preventive upgrades"
+          ],
+          "resources_needed": [
+            "Standard maintenance crew"
+          ],
+          "estimated_downtime_hours": 2
+        },
+        "validated": true,
+        "overall_confidence": 0.717,
+        "consolidated_recommendations": [
+          "Schedule maintenance within 7 days",
+          "Schedule specialized Pump maintenance",
+          "Priority: MEDIUM",
+          "Execute within: 3-7 days",
+          "Estimated downtime: 2 hours",
+          "Analysis validated - proceed with recommendations"
+        ]
+      },
+      {
+        "severity": "MEDIUM",
+        "timeline": "3-7 days",
+        "action_plan": {
+          "immediate_actions": [],
+          "short_term_actions": [
+            "Schedule maintenance window",
+            "Perform detailed inspection",
+            "Update maintenance logs"
+          ],
+          "long_term_actions": [
+            "Review maintenance schedule",
+            "Consider preventive upgrades"
+          ],
+          "resources_needed": [
+            "Standard maintenance crew"
+          ],
+          "estimated_downtime_hours": 2
+        },
+        "validated": true,
+        "overall_confidence": 0.717,
+        "consolidated_recommendations": [
+          "Schedule maintenance within 7 days",
+          "Schedule specialized Pump maintenance",
+          "Priority: MEDIUM",
+          "Execute within: 3-7 days",
+          "Estimated downtime: 2 hours",
+          "Analysis validated - proceed with recommendations"
+        ]
+      }
+    ]
+  },
+  {
+    "summary": {
+      "equipment_id": "EQ06800",
+      "runs": 7,
+      "majority_priority": "CRITICAL",
+      "majority_timeline": "0-4 hours",
+      "mean_confidence": 0.75,
+      "validation_rate": 0.7142857142857143,
+      "priorities_distribution": {
+        "CRITICAL": 5,
+        "HIGH": 2
+      },
+      "timeline_distribution": {
+        "0-4 hours": 5,
+        "24-48 hours": 2
+      },
+      "aggregated_action_plan": {
+        "immediate_actions": [
+          "Stop equipment operation",
+          "Isolate affected system",
+          "Contact emergency maintenance team",
+          "Prepare diagnostic equipment",
+          "Reduce operating load to 50%",
+          "Increase monitoring frequency"
+        ],
+        "short_term_actions": [
+          "Schedule inspection within 48h",
+          "Order replacement parts",
+          "Prepare maintenance procedure"
+        ],
+        "long_term_actions": [],
+        "resources_needed": [
+          "Emergency crew",
+          "Spare parts",
+          "Diagnostic tools",
+          "Maintenance team",
+          "Inspection tools"
+        ],
+        "estimated_downtime_hours": 6.857142857142857
+      }
+    },
+    "runs": [
+      {
+        "severity": "CRITICAL",
+        "timeline": "0-4 hours",
+        "action_plan": {
+          "immediate_actions": [
+            "Stop equipment operation",
+            "Isolate affected system",
+            "Contact emergency maintenance team",
+            "Prepare diagnostic equipment"
+          ],
+          "short_term_actions": [],
+          "long_term_actions": [],
+          "resources_needed": [
+            "Emergency crew",
+            "Spare parts",
+            "Diagnostic tools"
+          ],
+          "estimated_downtime_hours": 8
+        },
+        "validated": true,
+        "overall_confidence": 0.783,
+        "consolidated_recommendations": [
+          "Immediate inspection required",
+          "Priority: CRITICAL",
+          "Schedule specialized Pump maintenance",
+          "Execute within: 0-4 hours",
+          "Estimated downtime: 8 hours",
+          "Analysis validated - proceed with recommendations"
+        ]
+      },
+      {
+        "severity": "HIGH",
+        "timeline": "24-48 hours",
+        "action_plan": {
+          "immediate_actions": [
+            "Reduce operating load to 50%",
+            "Increase monitoring frequency"
+          ],
+          "short_term_actions": [
+            "Schedule inspection within 48h",
+            "Order replacement parts",
+            "Prepare maintenance procedure"
+          ],
+          "long_term_actions": [],
+          "resources_needed": [
+            "Maintenance team",
+            "Inspection tools"
+          ],
+          "estimated_downtime_hours": 4
+        },
+        "validated": false,
+        "overall_confidence": 0.717,
+        "consolidated_recommendations": [
+          "Immediate inspection required",
+          "Priority: HIGH",
+          "Standard maintenance protocol sufficient",
+          "Execute within: 24-48 hours",
+          "Estimated downtime: 4 hours",
+          "CAUTION: Inconsistencies detected - human review recommended",
+          "Issue: Mixed severity signals - needs review"
+        ]
+      },
+      {
+        "severity": "CRITICAL",
+        "timeline": "0-4 hours",
+        "action_plan": {
+          "immediate_actions": [
+            "Stop equipment operation",
+            "Isolate affected system",
+            "Contact emergency maintenance team",
+            "Prepare diagnostic equipment"
+          ],
+          "short_term_actions": [],
+          "long_term_actions": [],
+          "resources_needed": [
+            "Emergency crew",
+            "Spare parts",
+            "Diagnostic tools"
+          ],
+          "estimated_downtime_hours": 8
+        },
+        "validated": true,
+        "overall_confidence": 0.783,
+        "consolidated_recommendations": [
+          "Immediate inspection required",
+          "Priority: CRITICAL",
+          "Schedule specialized Pump maintenance",
+          "Execute within: 0-4 hours",
+          "Estimated downtime: 8 hours",
+          "Analysis validated - proceed with recommendations"
+        ]
+      },
+      {
+        "severity": "HIGH",
+        "timeline": "24-48 hours",
+        "action_plan": {
+          "immediate_actions": [
+            "Reduce operating load to 50%",
+            "Increase monitoring frequency"
+          ],
+          "short_term_actions": [
+            "Schedule inspection within 48h",
+            "Order replacement parts",
+            "Prepare maintenance procedure"
+          ],
+          "long_term_actions": [],
+          "resources_needed": [
+            "Maintenance team",
+            "Inspection tools"
+          ],
+          "estimated_downtime_hours": 4
+        },
+        "validated": false,
+        "overall_confidence": 0.717,
+        "consolidated_recommendations": [
+          "Immediate inspection required",
+          "Priority: HIGH",
+          "Standard maintenance protocol sufficient",
+          "Execute within: 24-48 hours",
+          "Estimated downtime: 4 hours",
+          "CAUTION: Inconsistencies detected - human review recommended",
+          "Issue: Mixed severity signals - needs review"
+        ]
+      },
+      {
+        "severity": "CRITICAL",
+        "timeline": "0-4 hours",
+        "action_plan": {
+          "immediate_actions": [
+            "Stop equipment operation",
+            "Isolate affected system",
+            "Contact emergency maintenance team",
+            "Prepare diagnostic equipment"
+          ],
+          "short_term_actions": [],
+          "long_term_actions": [],
+          "resources_needed": [
+            "Emergency crew",
+            "Spare parts",
+            "Diagnostic tools"
+          ],
+          "estimated_downtime_hours": 8
+        },
+        "validated": true,
+        "overall_confidence": 0.75,
+        "consolidated_recommendations": [
+          "Immediate inspection required",
+          "Priority: CRITICAL",
+          "Schedule specialized Pump maintenance",
+          "Execute within: 0-4 hours",
+          "Estimated downtime: 8 hours",
+          "Analysis validated - proceed with recommendations"
+        ]
+      },
+      {
+        "severity": "CRITICAL",
+        "timeline": "0-4 hours",
+        "action_plan": {
+          "immediate_actions": [
+            "Stop equipment operation",
+            "Isolate affected system",
+            "Contact emergency maintenance team",
+            "Prepare diagnostic equipment"
+          ],
+          "short_term_actions": [],
+          "long_term_actions": [],
+          "resources_needed": [
+            "Emergency crew",
+            "Spare parts",
+            "Diagnostic tools"
+          ],
+          "estimated_downtime_hours": 8
+        },
+        "validated": true,
+        "overall_confidence": 0.75,
+        "consolidated_recommendations": [
+          "Immediate inspection required",
+          "Priority: CRITICAL",
+          "Schedule specialized Pump maintenance",
+          "Execute within: 0-4 hours",
+          "Estimated downtime: 8 hours",
+          "Analysis validated - proceed with recommendations"
+        ]
+      },
+      {
+        "severity": "CRITICAL",
+        "timeline": "0-4 hours",
+        "action_plan": {
+          "immediate_actions": [
+            "Stop equipment operation",
+            "Isolate affected system",
+            "Contact emergency maintenance team",
+            "Prepare diagnostic equipment"
+          ],
+          "short_term_actions": [],
+          "long_term_actions": [],
+          "resources_needed": [
+            "Emergency crew",
+            "Spare parts",
+            "Diagnostic tools"
+          ],
+          "estimated_downtime_hours": 8
+        },
+        "validated": true,
+        "overall_confidence": 0.75,
+        "consolidated_recommendations": [
+          "Immediate inspection required",
+          "Priority: CRITICAL",
+          "Standard maintenance protocol sufficient",
+          "Execute within: 0-4 hours",
+          "Estimated downtime: 8 hours",
+          "Analysis validated - proceed with recommendations"
+        ]
+      }
+    ]
+  },
+  {
+    "summary": {
+      "equipment_id": "EQ00051",
+      "runs": 7,
+      "majority_priority": "CRITICAL",
+      "majority_timeline": "0-4 hours",
+      "mean_confidence": 0.7405714285714285,
+      "validation_rate": 1.0,
+      "priorities_distribution": {
+        "CRITICAL": 7
+      },
+      "timeline_distribution": {
+        "0-4 hours": 7
+      },
+      "aggregated_action_plan": {
+        "immediate_actions": [
+          "Stop equipment operation",
+          "Isolate affected system",
+          "Contact emergency maintenance team",
+          "Prepare diagnostic equipment"
+        ],
+        "short_term_actions": [],
+        "long_term_actions": [],
+        "resources_needed": [
+          "Emergency crew",
+          "Spare parts",
+          "Diagnostic tools"
+        ],
+        "estimated_downtime_hours": 8.0
+      }
+    },
+    "runs": [
+      {
+        "severity": "CRITICAL",
+        "timeline": "0-4 hours",
+        "action_plan": {
+          "immediate_actions": [
+            "Stop equipment operation",
+            "Isolate affected system",
+            "Contact emergency maintenance team",
+            "Prepare diagnostic equipment"
+          ],
+          "short_term_actions": [],
+          "long_term_actions": [],
+          "resources_needed": [
+            "Emergency crew",
+            "Spare parts",
+            "Diagnostic tools"
+          ],
+          "estimated_downtime_hours": 8
+        },
+        "validated": true,
+        "overall_confidence": 0.717,
+        "consolidated_recommendations": [
+          "Immediate inspection required",
+          "Priority: CRITICAL",
+          "Standard maintenance protocol sufficient",
+          "Execute within: 0-4 hours",
+          "Estimated downtime: 8 hours",
+          "Analysis validated - proceed with recommendations"
+        ]
+      },
+      {
+        "severity": "CRITICAL",
+        "timeline": "0-4 hours",
+        "action_plan": {
+          "immediate_actions": [
+            "Stop equipment operation",
+            "Isolate affected system",
+            "Contact emergency maintenance team",
+            "Prepare diagnostic equipment"
+          ],
+          "short_term_actions": [],
+          "long_term_actions": [],
+          "resources_needed": [
+            "Emergency crew",
+            "Spare parts",
+            "Diagnostic tools"
+          ],
+          "estimated_downtime_hours": 8
+        },
+        "validated": true,
+        "overall_confidence": 0.75,
+        "consolidated_recommendations": [
+          "Immediate inspection required",
+          "Priority: CRITICAL",
+          "Schedule specialized Compressor maintenance",
+          "Execute within: 0-4 hours",
+          "Estimated downtime: 8 hours",
+          "Analysis validated - proceed with recommendations"
+        ]
+      },
+      {
+        "severity": "CRITICAL",
+        "timeline": "0-4 hours",
+        "action_plan": {
+          "immediate_actions": [
+            "Stop equipment operation",
+            "Isolate affected system",
+            "Contact emergency maintenance team",
+            "Prepare diagnostic equipment"
+          ],
+          "short_term_actions": [],
+          "long_term_actions": [],
+          "resources_needed": [
+            "Emergency crew",
+            "Spare parts",
+            "Diagnostic tools"
+          ],
+          "estimated_downtime_hours": 8
+        },
+        "validated": true,
+        "overall_confidence": 0.75,
+        "consolidated_recommendations": [
+          "Immediate inspection required",
+          "Priority: CRITICAL",
+          "Schedule specialized Compressor maintenance",
+          "Execute within: 0-4 hours",
+          "Estimated downtime: 8 hours",
+          "Analysis validated - proceed with recommendations"
+        ]
+      },
+      {
+        "severity": "CRITICAL",
+        "timeline": "0-4 hours",
+        "action_plan": {
+          "immediate_actions": [
+            "Stop equipment operation",
+            "Isolate affected system",
+            "Contact emergency maintenance team",
+            "Prepare diagnostic equipment"
+          ],
+          "short_term_actions": [],
+          "long_term_actions": [],
+          "resources_needed": [
+            "Emergency crew",
+            "Spare parts",
+            "Diagnostic tools"
+          ],
+          "estimated_downtime_hours": 8
+        },
+        "validated": true,
+        "overall_confidence": 0.75,
+        "consolidated_recommendations": [
+          "Immediate inspection required",
+          "Priority: CRITICAL",
+          "Standard maintenance protocol sufficient",
+          "Execute within: 0-4 hours",
+          "Estimated downtime: 8 hours",
+          "Analysis validated - proceed with recommendations"
+        ]
+      },
+      {
+        "severity": "CRITICAL",
+        "timeline": "0-4 hours",
+        "action_plan": {
+          "immediate_actions": [
+            "Stop equipment operation",
+            "Isolate affected system",
+            "Contact emergency maintenance team",
+            "Prepare diagnostic equipment"
+          ],
+          "short_term_actions": [],
+          "long_term_actions": [],
+          "resources_needed": [
+            "Emergency crew",
+            "Spare parts",
+            "Diagnostic tools"
+          ],
+          "estimated_downtime_hours": 8
+        },
+        "validated": true,
+        "overall_confidence": 0.75,
+        "consolidated_recommendations": [
+          "Immediate inspection required",
+          "Priority: CRITICAL",
+          "Standard maintenance protocol sufficient",
+          "Execute within: 0-4 hours",
+          "Estimated downtime: 8 hours",
+          "Analysis validated - proceed with recommendations"
+        ]
+      },
+      {
+        "severity": "CRITICAL",
+        "timeline": "0-4 hours",
+        "action_plan": {
+          "immediate_actions": [
+            "Stop equipment operation",
+            "Isolate affected system",
+            "Contact emergency maintenance team",
+            "Prepare diagnostic equipment"
+          ],
+          "short_term_actions": [],
+          "long_term_actions": [],
+          "resources_needed": [
+            "Emergency crew",
+            "Spare parts",
+            "Diagnostic tools"
+          ],
+          "estimated_downtime_hours": 8
+        },
+        "validated": true,
+        "overall_confidence": 0.717,
+        "consolidated_recommendations": [
+          "Immediate inspection required",
+          "Priority: CRITICAL",
+          "Standard maintenance protocol sufficient",
+          "Execute within: 0-4 hours",
+          "Estimated downtime: 8 hours",
+          "Analysis validated - proceed with recommendations"
+        ]
+      },
+      {
+        "severity": "CRITICAL",
+        "timeline": "0-4 hours",
+        "action_plan": {
+          "immediate_actions": [
+            "Stop equipment operation",
+            "Isolate affected system",
+            "Contact emergency maintenance team",
+            "Prepare diagnostic equipment"
+          ],
+          "short_term_actions": [],
+          "long_term_actions": [],
+          "resources_needed": [
+            "Emergency crew",
+            "Spare parts",
+            "Diagnostic tools"
+          ],
+          "estimated_downtime_hours": 8
+        },
+        "validated": true,
+        "overall_confidence": 0.75,
+        "consolidated_recommendations": [
+          "Immediate inspection required",
+          "Priority: CRITICAL",
+          "Schedule specialized Compressor maintenance",
+          "Execute within: 0-4 hours",
+          "Estimated downtime: 8 hours",
+          "Analysis validated - proceed with recommendations"
+        ]
+      }
+    ]
+  }
+]
